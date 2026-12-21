@@ -2,6 +2,8 @@
 
 Guide hub: https://collenmalik987.github.io/purble-place-play-online/
 
+Full article: https://github.com/CollenMalik987/purbleplace
+
 Purble Place is the classic puzzle game that came free with Windows Vista and Windows 7. Microsoft removed it from Windows 8 onwards, so most people now play it in the browser.
 
 Play it free here, no download needed: https://purbleplace.us/
